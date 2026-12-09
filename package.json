@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "AL&S Media website",
   "scripts": {
-    "start": "serve -s . -l $PORT"
+    "start": "serve -s public -l $PORT"
   },
   "dependencies": {
     "serve": "^14.2.0"
